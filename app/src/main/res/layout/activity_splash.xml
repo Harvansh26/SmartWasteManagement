@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:background="#ACD3A8">
+
+    <ImageView
+        android:id="@+id/splashImage"
+        android:layout_width="500dp"
+        android:layout_height="500dp"
+        android:src="@drawable/icons8_garbage_500"
+        android:contentDescription="Splash Image"/>
+
+</RelativeLayout>

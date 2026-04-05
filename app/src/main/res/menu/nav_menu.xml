@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/profile"
+          android:icon="@drawable/icons8_male_user_48"
+        android:title="Profile" />
+
+    <item android:id="@+id/history"
+        android:icon="@drawable/icons8_history_50"
+        android:title="History" />
+
+    <item android:id="@+id/feedback"
+        android:icon="@drawable/icons8_feedback_32"
+        android:title="Feedback" />
+
+</menu>
